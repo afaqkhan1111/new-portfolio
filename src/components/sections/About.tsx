@@ -5,12 +5,12 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 const About = () => {
   const features = [{
     icon: <Code className="h-8 w-8 text-blue-400" />,
-    title: "3+ Years Experience",
+    title: "4+ Years Experience",
     description: "Proven track record in software development across various technologies and domains."
   }, {
     icon: <Brain className="h-8 w-8 text-purple-400" />,
     title: "AI/ML Specialist",
-    description: "8 months of focused experience in artificial intelligence and machine learning projects."
+    description: "2+ years of focused experience in artificial intelligence and machine learning projects."
   }, {
     icon: <Rocket className="h-8 w-8 text-green-400" />,
     title: "Innovation Focused",
@@ -39,14 +39,14 @@ const About = () => {
           <div className="order-1 lg:order-2 space-y-6">
             <h2 className="section-title">About Me</h2>
             <p className="text-lg text-gray-700 leading-relaxed">
-              I'm a passionate software engineer with over 3 years of experience
+              I'm a passionate software engineer with over 4 years of experience
               in building robust, scalable applications. My journey began with
               traditional software development, and I've recently expanded into
               the exciting world of artificial intelligence and machine
               learning.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Over the past 8 months, I've delved deep into AI/ML technologies,
+              Over the past 2+ years, I've delved deep into AI/ML technologies,
               working on projects that leverage machine learning algorithms,
               neural networks, and data analysis to solve real-world problems. I
               believe in the power of technology to transform industries and

@@ -5,9 +5,8 @@ import { ArrowRight, Download } from "lucide-react";
 const Hero = () => {
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/lovable-uploads/e899f608-bda3-401d-b794-446eab57bd8b.png';
-    link.download = 'Afaq_Khan_CV.webp';
-    link.target = '_blank';
+    link.href = '/afaqkhanCV.pdf';
+    link.download = 'afaqkhanCV.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -24,7 +23,7 @@ const Hero = () => {
             </h1>
             <p className="text-xl text-gray-600 max-w-xl leading-relaxed">
               <span className="font-semibold block text-2xl text-primary mb-2">Software Engineer & AI/ML Specialist</span>
-              Passionate software engineer with 3+ years of experience building innovative solutions. Specialized in AI and Machine Learning with 8 months of hands-on experience in cutting-edge technologies.
+              Passionate software engineer with 4+ years of experience building innovative solutions. Specialized in AI and Machine Learning with 2+ years of hands-on experience in cutting-edge technologies.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <Button className="btn-primary" asChild>
